@@ -1,0 +1,66 @@
+[
+  {
+    "id": "song_01",
+    "title": "기억의 습작",
+    "artist": "전람회",
+    "genre": "발라드",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album1.jpg",
+    "description": "김동률의 깊고 웅장한 보컬과 피아노 선율이 어우러진 1990년대 한국 발라드의 대표 명곡입니다."
+  },
+  {
+    "id": "song_02",
+    "title": "그대 내게 다시",
+    "artist": "변진섭",
+    "genre": "발라드",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album2.jpg",
+    "description": "노영심 작사·작곡의 서정적인 멜로디와 변진섭의 감미로운 미성이 돋보이는 클래식 발라드입니다."
+  },
+  {
+    "id": "song_03",
+    "title": "이젠 그랬으면 좋겠네",
+    "artist": "조용필",
+    "genre": "발라드 / 가요",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album3.jpg",
+    "description": "지친 마음을 위로하는 담담하면서도 울림 있는 가사와 멜로디가 시대를 넘어 사랑받는 곡입니다."
+  },
+  {
+    "id": "song_04",
+    "title": "행복한 나를",
+    "artist": "에코",
+    "genre": "R&B / 발라드",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album4.jpg",
+    "description": "부드러운 R&B 리듬과 따뜻한 하모니, 사랑하는 사람을 향한 진심이 담긴 1990년대 명곡입니다."
+  },
+  {
+    "id": "song_05",
+    "title": "벌써 일년",
+    "artist": "Brown Eyes",
+    "genre": "R&B / 소울",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album5.jpg",
+    "description": "세련된 미디엄 템포의 R&B 비트와 나얼·윤건의 호소력 짙은 보컬 화음이 인상적인 곡입니다."
+  },
+  {
+    "id": "song_06",
+    "title": "사랑할수록",
+    "artist": "부활",
+    "genre": "록 발라드",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album6.jpg",
+    "description": "김재기의 애절한 고음과 김태원의 서정적인 기타 솔로가 완벽한 조화를 이루는 록 발라드입니다."
+  },
+  {
+    "id": "song_07",
+    "title": "내 마음에 비친 내 모습",
+    "artist": "유재하",
+    "genre": "발라드 / 포크",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album7.jpg",
+    "description": "스스로를 돌아보는 진솔한 가사와 클래식한 편곡이 돋보이는 한국 대중음악사의 기념비적인 곡입니다."
+  },
+  {
+    "id": "song_08",
+    "title": "여전히 아름다운지",
+    "artist": "토이 (Feat. 김연우)",
+    "genre": "발라드",
+    "imageUrl": "https://raw.githubusercontent.com/alscjdl/playlist-data/main/album8.jpg",
+    "description": "유희열 특유의 섬세한 감성과 김연우의 맑고 애절한 보컬이 어우러진 이별 발라드 명곡입니다."
+  }
+]
